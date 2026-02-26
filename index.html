@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Şiir Arama</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="brand-title">Dijital Şiir Keşif Sistemi</div>
+      <h1>Şiir Arama</h1>
+      <div class="subtitle">
+        Kelimeyi yaz, o kelimeyi içeren şiirleri bulalım veya aşağıdan bir kategori seçerek o türdeki şiirleri keşfedelim.
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel panel-controls">
+        <div class="section-title">Arama</div>
+        <div class="search-row">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Örn: aşk, isyan, yalnızlık..."
+          />
+          <button id="searchButton">Ara</button>
+        </div>
+        <div class="info">
+          Arama hem başlıkta hem şairde hem de şiir metninde yapılır (büyük/küçük harf duyarsız).
+        </div>
+        <div class="all-row">
+          <button id="allButton" class="secondary-button">Tüm Şiirler (Dizin)</button>
+        </div>
+      </section>
+
+      <section class="panel panel-results">
+        <div class="section-title">Sonuçlar / Tüm Şiirler</div>
+        <div id="resultCount" class="count"></div>
+        <div id="results" class="results"></div>
+      </section>
+    </main>
+  </div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
